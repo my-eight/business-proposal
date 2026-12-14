@@ -125,7 +125,7 @@
     .service-conditions { max-width: 65ch; margin-top: 16px; }
     .service-conditions strong { font-weight: 600; }
 
-    .standalone-services {
+    .service-note {
       width: fit-content;
       margin-top: 12px;
       padding: 8px 12px;
@@ -172,6 +172,7 @@
     .service-row h3 { color: var(--blue); font-size: 21px; line-height: 1.2; }
     .service-row p { color: var(--muted); }
     .service-row p + p { margin-top: 6px; }
+    .service-row .service-note { margin-top: 9px; color: var(--ink); }
 
     .contact {
       display: grid;
@@ -260,7 +261,7 @@
       .project { margin-top: 3mm; font-size: 16pt; }
       .lead { margin-top: 1mm; font-size: 11.5pt; line-height: 1.28; }
       .service-conditions { margin-top: 1.4mm; }
-      .standalone-services { margin-top: 1.5mm; padding: 1mm 2mm; border-left-width: .6mm; }
+      .service-note { margin-top: 1.5mm; padding: 1mm 2mm; border-left-width: .6mm; }
       .offer-card { padding: 2.5mm 3mm; border-radius: 2.5mm; }
       .offer-card h2 { margin-bottom: 1mm; }
       .offer-card dl > div {
@@ -278,6 +279,7 @@
       .service-row { grid-template-columns: 22% minmax(0, 1fr); gap: 2mm; padding: 1.25mm 0; }
       .service-row h3 { font-size: 10.5pt; }
       .service-row p + p { margin-top: .6mm; }
+      .service-row .service-note { margin-top: 1.2mm; }
       .contact { grid-template-columns: minmax(0, 1fr) max-content; gap: 3mm; padding: 2.5mm 3mm; margin: 0; border-radius: 2mm; }
       .contact .section-title { margin-bottom: 1mm; font-size: 13pt; }
       .contact address { gap: .55mm; }
@@ -315,7 +317,7 @@
         <h2 class="project">Продвижение, техподдержка и безопасность</h2>
         <p class="lead">Продвигаем продукцию «КРЕПФИЛД» в поиске, на картах и в ответах ИИ. Техподдержка включает доработки сайта. В пакет безопасности входят независимые копии и восстановление сайта.</p>
         <p class="service-conditions"><strong>SEO и GEO подключаются вместе с техподдержкой</strong>, в рамках которой мы дорабатываем структуру сайта, настраиваем индексацию страниц и внедряем микроразметку данных о продукции.</p>
-        <p class="standalone-services">Техподдержку и безопасность веб‑проекта можно подключить отдельно.</p>
+        <p class="service-note">Техподдержку и безопасность веб‑проекта можно подключить отдельно.</p>
       </div>
       <aside class="offer-card" id="pricing" aria-labelledby="offer-summary">
         <h2 id="offer-summary">Стоимость в месяц</h2>
@@ -342,7 +344,10 @@
       </article>
       <article class="service-row">
         <h3>Техподдержка</h3>
-        <p>Принимаем заявки и согласуем оценку в часах до начала работ. Дорабатываем функциональность и интерфейс, внедряем правки в коде для SEO и GEO. Тестируем изменения, сдаём результат и фиксируем затраченное время.</p>
+        <div>
+          <p>Принимаем заявки и согласуем оценку в часах до начала работ. Дорабатываем функциональность и интерфейс, внедряем правки в коде для SEO и GEO. Тестируем изменения, сдаём результат и фиксируем затраченное время.</p>
+          <p class="service-note">Крупные задачи по разработке и доработке, а также работы сверх ежемесячного лимита согласуем по отдельной смете. Сниженная ставка — <strong>2&nbsp;100&nbsp;₽/час</strong>.</p>
+        </div>
       </article>
       <article class="service-row">
         <h3>Безопасность веб‑проекта</h3>
