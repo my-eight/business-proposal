@@ -78,7 +78,6 @@
 
     .brand { display: block; flex: 0 0 auto; }
     .brand img { width: 160px; height: auto; }
-    .header-nav { display: flex; flex-wrap: wrap; gap: 12px 30px; font-size: 15px; }
 
     .print-button {
       display: inline-flex;
@@ -104,14 +103,13 @@
       padding-block: 70px 58px;
     }
 
-    .recipient, .offer-card h2 {
+    .offer-card h2 {
       font-size: 14px;
       font-weight: 500;
       letter-spacing: .045em;
       text-transform: uppercase;
     }
 
-    .recipient { color: var(--blue); margin-bottom: 18px; }
 
     h1 {
       font-size: clamp(1.75rem, 5.55vw, 4.65rem);
@@ -122,8 +120,16 @@
 
     h1 span { display: block; }
 
+    .recipient {
+      margin-top: 12px;
+      color: var(--blue);
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
     .project {
-      margin-top: 21px;
+      margin-top: 14px;
       font-size: clamp(1.25rem, 2.45vw, 1.8rem);
       line-height: 1.22;
     }
@@ -229,12 +235,11 @@
       .wrap { width: calc(100% - 40px); }
       .header-inner { min-height: 66px; gap: 12px; }
       .brand img { width: 125px; }
-      .header-nav { display: none; }
       .print-button { padding: 9px 14px; font-size: 14px; }
       .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 37px 30px; }
       h1 { font-size: clamp(1.7rem, 8.15vw, 3.65rem); }
-      .recipient { margin-bottom: 12px; }
-      .project { margin-top: 16px; }
+      .recipient { margin-top: 9px; }
+      .project { margin-top: 12px; }
       .lead { font-size: 17px; }
       .offer-card { padding: 18px; }
     }
@@ -262,12 +267,12 @@
       .wrap { width: 100%; max-width: none; }
       .header-inner { min-height: auto; padding-bottom: 3mm; }
       .brand img { width: 34mm; }
-      .header-nav, .print-button { display: none; }
+      .print-button { display: none; }
       .hero { grid-template-columns: minmax(0, 1fr) minmax(48mm, .38fr); gap: 5mm; padding-block: 6mm 5mm; }
-      .recipient, .offer-card h2 { font-size: 9pt; }
-      .recipient { margin-bottom: 2mm; }
+      .offer-card h2 { font-size: 9pt; }
       h1 { font-size: 30pt; }
-      .project { margin-top: 3mm; font-size: 16pt; }
+      .recipient { margin-top: 2mm; font-size: 10pt; }
+      .project { margin-top: 2.5mm; font-size: 16pt; }
       .lead { margin-top: 1mm; font-size: 11.5pt; line-height: 1.28; }
       .offer-card { padding: 3mm 4mm; border-radius: 2.5mm; }
       .offer-card h2 { margin-bottom: 1mm; }
@@ -299,12 +304,6 @@
       <a class="brand" href="https://affetta.ru/" aria-label="Affetta — сайт компании">
         <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4gPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAuMDAgNDEuODEiIGRhdGEtZ3VpZGVzPSJ7JnF1b3Q7dmVydGljYWwmcXVvdDs6W10sJnF1b3Q7aG9yaXpvbnRhbCZxdW90OzpbXX0iPjxkZWZzPjwvZGVmcz48cGF0aCBmaWxsPSJibGFjayIgc3Ryb2tlPSJub25lIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLW9wYWNpdHk9IjEiIGlkPSJ0U3ZnNWEyY2EzNGQ0YSIgdGl0bGU9IlBhdGggMSIgZD0iTTE4LjYwOTUgMzIuNTc2M0MxNy44MDM4IDI5Ljg2MSAxNi45OTggMjcuMTQ1NyAxNi4xOTIzIDI0LjQzMDRDMTMuMDM1NSAyNC40MzA0IDkuODc4NyAyNC40MzA0IDYuNzIxOSAyNC40MzA0QzUuOTE2MSAyNy4xNDU3IDUuMTEwNCAyOS44NjEgNC4zMDQ2IDMyLjU3NjNDMi44Njk3IDMyLjU3NjMgMS40MzQ4IDMyLjU3NjMgLTAuMDAwMSAzMi41NzYzQzIuMzUwOSAyNC43OTQ3IDQuNzAyIDE3LjAxMyA3LjA1MyA5LjIzMTRDOS45NzggOS4yMzE0IDEyLjkwMyA5LjIzMTQgMTUuODI4IDkuMjMxNEMxOC4xOTAxIDE3LjAxMyAyMC41NTIyIDI0Ljc5NDcgMjIuOTE0MyAzMi41NzYzQzIxLjQ3OTQgMzIuNTc2MyAyMC4wNDQ0IDMyLjU3NjMgMTguNjA5NSAzMi41NzYzWk03LjgxNDYgMjAuNzIxN0MxMC4yMzE5IDIwLjcyMTcgMTIuNjQ5MSAyMC43MjE3IDE1LjA2NjQgMjAuNzIxN0MxNC4wMzk5IDE3LjI1NTkgMTMuMDEzNCAxMy43OSAxMS45ODY5IDEwLjMyNDJDMTEuNjIyNyAxMC4zMjQyIDExLjI1ODQgMTAuMzI0MiAxMC44OTQxIDEwLjMyNDJDOS44Njc2IDEzLjc5IDguODQxMSAxNy4yNTU5IDcuODE0NiAyMC43MjE3WiI+PC9wYXRoPjxwYXRoIGZpbGw9ImJsYWNrIiBzdHJva2U9Im5vbmUiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMSIgaWQ9InRTdmcxODNhMzQ1YzY5NiIgdGl0bGU9IlBhdGggMiIgZD0iTTQ4LjY5NjggMjAuOTUzNUM0OC42OTY4IDIzLjUzNjQgNDcuNzU4NyAyNS42MjI1IDQ1Ljg4MjIgMjcuMjExOUM0NC4wMjc5IDI4Ljc3OTMgNDEuMzEyNiAyOS42ODQ0IDM3LjczNjQgMjkuOTI3MkMzNy43MzY0IDMwLjgxMDMgMzcuNzM2NCAzMS42OTMzIDM3LjczNjQgMzIuNTc2M0MzNi40NjcgMzIuNTc2MyAzNS4xOTc3IDMyLjU3NjMgMzMuOTI4MyAzMi41NzYzQzMzLjkyODMgMzEuNjkzMyAzMy45MjgzIDMwLjgxMDMgMzMuOTI4MyAyOS45MjcyQzMwLjMzIDI5LjY4NDQgMjcuNTkyNiAyOC43NzkzIDI1LjcxNjMgMjcuMjExOUMyMy44NjE5IDI1LjYyMjUgMjIuOTM0NyAyMy41MzY0IDIyLjkzNDcgMjAuOTUzNUMyMi45MzQ3IDE4LjM5MjggMjMuODYxOSAxNi4zMjg3IDI1LjcxNjMgMTQuNzYxM0MyNy41OTI2IDEzLjE3MTkgMzAuMzMgMTIuMjU1OCAzMy45MjgzIDEyLjAxMjlDMzMuOTI4MyAxMS4wODU4IDMzLjkyODMgMTAuMTU4NiAzMy45MjgzIDkuMjMxNEMzNS4xOTc3IDkuMjMxNCAzNi40NjcgOS4yMzE0IDM3LjczNjQgOS4yMzE0QzM3LjczNjQgMTAuMTU4NiAzNy43MzY0IDExLjA4NTggMzcuNzM2NCAxMi4wMTI5QzQxLjMxMjYgMTIuMjU1OCA0NC4wMjc5IDEzLjE3MTkgNDUuODgyMiAxNC43NjEzQzQ3Ljc1ODcgMTYuMzI4NyA0OC42OTY4IDE4LjM5MjggNDguNjk2OCAyMC45NTM1Wk0zNy43MzY0IDI2LjIxODVDNDAuMDc2MyAyNi4wNjQgNDEuNzc2MSAyNS41NTYyIDQyLjgzNTggMjQuNjk1M0M0My44OTU0IDIzLjgxMjMgNDQuNDI1MyAyMi41NjUxIDQ0LjQyNTMgMjAuOTUzNUM0NC40MjUzIDE5LjM0MiA0My44ODQ0IDE4LjEwNTggNDIuODAyNyAxNy4yNDQ4QzQxLjc0MzEgMTYuMzgzOSA0MC4wNTQzIDE1Ljg3NjIgMzcuNzM2NCAxNS43MjE2QzM3LjczNjQgMTkuMjIwNiAzNy43MzY0IDIyLjcxOTYgMzcuNzM2NCAyNi4yMTg1Wk0yOC43OTU3IDE3LjI0NDhDMjcuNzM2MSAxOC4xMDU4IDI3LjIwNjQgMTkuMzQyIDI3LjIwNjQgMjAuOTUzNUMyNy4yMDY0IDIyLjU2NTEgMjcuNzM2MSAyMy44MTIzIDI4Ljc5NTcgMjQuNjk1M0MyOS44Nzc1IDI1LjU1NjIgMzEuNTg4NCAyNi4wNjQgMzMuOTI4MyAyNi4yMTg1QzMzLjkyODMgMjIuNzE5NiAzMy45MjgzIDE5LjIyMDYgMzMuOTI4MyAxNS43MjE2QzMxLjU4ODQgMTUuODc2MiAyOS44Nzc1IDE2LjM4MzkgMjguNzk1NyAxNy4yNDQ4WiI+PC9wYXRoPjxwYXRoIGZpbGw9ImJsYWNrIiBzdHJva2U9Im5vbmUiIGZpbGwtb3BhY2l0eT0iMSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMSIgaWQ9InRTdmc1YTBjZmM3OGUxIiB0aXRsZT0iUGF0aCAzIiBkPSJNNzUuODU5OCAyMC45NTM1Qzc1Ljg1OTggMjMuNTM2NCA3NC45MjE5IDI1LjYyMjUgNzMuMDQ1NSAyNy4yMTE5QzcxLjE5MTEgMjguNzc5MyA2OC40NzU4IDI5LjY4NDQgNjQuODk5NiAyOS45MjcyQzY0Ljg5OTYgMzAuODEwMyA2NC44OTk2IDMxLjY5MzMgNjQuODk5NiAzMi41NzYzQzYzLjYzMDMgMzIuNTc2MyA2Mi4zNjA5IDMyLjU3NjMgNjEuMDkxNiAzMi41NzYzQzYxLjA5MTYgMzEuNjkzMyA2MS4wOTE2IDMwLjgxMDMgNjEuMDkxNiAyOS45MjcyQzU3LjQ5MzMgMjkuNjg0NCA1NC43NTU5IDI4Ljc3OTMgNTIuODc5NSAyNy4yMTE5QzUxLjAyNTEgMjUuNjIyNSA1MC4wOTggMjMuNTM2NCA1MC4wOTggMjAuOTUzNUM1MC4wOTggMTguMzkyOCA1MS4wMjUxIDE2LjMyODcgNTIuODc5NSAxNC43NjEzQzU0Ljc1NTkgMTMuMTcxOSA1Ny40OTMzIDEyLjI1NTggNjEuMDkxNiAxMi4wMTI5QzYxLjA5MTYgMTEuMDg1OCA2MS4wOTE2IDEwLjE1ODYgNjEuMDkxNiA5LjIzMTRDNjIuMzYwOSA5LjIzMTQgNjMuNjMwMyA5LjIzMTQgNjQuODk5NiA5LjIzMTRDNjQuODk5NiAxMC4xNTg2IDY0Ljg5OTYgMTEuMDg1OCA2NC44OTk2IDEyLjAxMjlDNjguNDc1OCAxMi4yNTU4IDcxLjE5MTEgMTMuMTcxOSA3My4wNDU1IDE0Ljc2MTNDNzQuOTIxOSAxNi4zMjg3IDc1Ljg1OTggMTguMzkyOCA3NS44NTk4IDIwLjk1MzVaTTY0Ljg5OTYgMjYuMjE4NUM2Ny4yMzk2IDI2LjA2NCA2OC45Mzk0IDI1LjU1NjIgNjkuOTk5IDI0LjY5NTNDNzEuMDU4NyAyMy44MTIzIDcxLjU4ODUgMjIuNTY1MSA3MS41ODg1IDIwLjk1MzVDNzEuNTg4NSAxOS4zNDIgNzEuMDQ3NiAxOC4xMDU4IDY5Ljk2NTkgMTcuMjQ0OEM2OC45MDYzIDE2LjM4MzkgNjcuMjE3NSAxNS44NzYyIDY0Ljg5OTYgMTUuNzIxNkM2NC44OTk2IDE5LjIyMDYgNjQuODk5NiAyMi43MTk2IDY0Ljg5OTYgMjYuMjE4NVpNNTUuOTU5IDE3LjI0NDhDNTQuODk5NCAxOC4xMDU4IDU0LjM2OTYgMTkuMzQyIDU0LjM2OTYgMjAuOTUzNUM1NC4zNjk2IDIyLjU2NTEgNTQuODk5NCAyMy44MTIzIDU1Ljk1OSAyNC42OTUzQzU3LjA0MDcgMjUuNTU2MiA1OC43NTE2IDI2LjA2NCA2MS4wOTE2IDI2LjIxODVDNjEuMDkxNiAyMi43MTk2IDYxLjA5MTYgMTkuMjIwNiA2MS4wOTE2IDE1LjcyMTZDNTguNzUxNiAxNS44NzYyIDU3LjA0MDcgMTYuMzgzOSA1NS45NTkgMTcuMjQ0OFoiPjwvcGF0aD48cGF0aCBmaWxsPSJibGFjayIgc3Ryb2tlPSJub25lIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLW9wYWNpdHk9IjEiIGlkPSJ0U3ZnN2RjMzlhZDg5NiIgdGl0bGU9IlBhdGggNCIgZD0iTTc4LjUxMzYgMzIuNTc2M0M3OC41MTM2IDI0Ljc5NDcgNzguNTEzNiAxNy4wMTMgNzguNTEzNiA5LjIzMTRDODMuNzc4NCA5LjIzMTQgODkuMDQzMiA5LjIzMTQgOTQuMzA4IDkuMjMxNEM5NC4zMDggMTAuNDY3NiA5NC4zMDggMTEuNzAzOSA5NC4zMDggMTIuOTQwMUM5MC40NjY5IDEyLjk0MDEgODYuNjI1OSAxMi45NDAxIDgyLjc4NDggMTIuOTQwMUM4Mi43ODQ4IDE0Ljk3MSA4Mi43ODQ4IDE3LjAwMiA4Mi43ODQ4IDE5LjAzMjlDODYuMDc0MiAxOS4wMzI5IDg5LjM2MzYgMTkuMDMyOSA5Mi42NTMgMTkuMDMyOUM5Mi42NTMgMjAuMjY5MiA5Mi42NTMgMjEuNTA1NCA5Mi42NTMgMjIuNzQxNkM4OS4zNjM2IDIyLjc0MTYgODYuMDc0MiAyMi43NDE2IDgyLjc4NDggMjIuNzQxNkM4Mi43ODQ4IDI0Ljc4MzYgODIuNzg0OCAyNi44MjU2IDgyLjc4NDggMjguODY3NkM4Ni42MjU5IDI4Ljg2NzYgOTAuNDY2OSAyOC44Njc2IDk0LjMwOCAyOC44Njc2Qzk0LjMwOCAzMC4xMDM4IDk0LjMwOCAzMS4zNCA5NC4zMDggMzIuNTc2M0M4OS4wNDMyIDMyLjU3NjMgODMuNzc4NCAzMi41NzYzIDc4LjUxMzYgMzIuNTc2M1oiPjwvcGF0aD48cGF0aCBmaWxsPSJibGFjayIgc3Ryb2tlPSJub25lIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLW9wYWNpdHk9IjEiIGlkPSJ0U3ZnMThhNTRhNmJkYzYiIHRpdGxlPSJQYXRoIDUiIGQ9Ik0xMTYuODU1NiA5LjIzMTRDMTE2Ljg1NTYgMTAuNDY3NiAxMTYuODU1NiAxMS43MDM5IDExNi44NTU2IDEyLjk0MDFDMTE0LjI2MTggMTIuOTQwMSAxMTEuNjY3OSAxMi45NDAxIDEwOS4wNzQxIDEyLjk0MDFDMTA5LjA3NDEgMTkuNDg1NSAxMDkuMDc0MSAyNi4wMzA5IDEwOS4wNzQxIDMyLjU3NjNDMTA3LjY1MDEgMzIuNTc2MyAxMDYuMjI2MSAzMi41NzYzIDEwNC44MDIxIDMyLjU3NjNDMTA0LjgwMjEgMjYuMDMwOSAxMDQuODAyMSAxOS40ODU1IDEwNC44MDIxIDEyLjk0MDFDMTAyLjE4NjIgMTIuOTQwMSA5OS41NzAyIDEyLjk0MDEgOTYuOTU0MyAxMi45NDAxQzk2Ljk1NDMgMTEuNzAzOSA5Ni45NTQzIDEwLjQ2NzYgOTYuOTU0MyA5LjIzMTRDMTAzLjU4ODEgOS4yMzE0IDExMC4yMjE4IDkuMjMxNCAxMTYuODU1NiA5LjIzMTRaIj48L3BhdGg+PHBhdGggZmlsbD0iYmxhY2siIHN0cm9rZT0ibm9uZSIgZmlsbC1vcGFjaXR5PSIxIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIxIiBpZD0idFN2Zzc1NDcwMTlmMWUiIHRpdGxlPSJQYXRoIDYiIGQ9Ik0xMzkuMTAzNSA5LjIzMTRDMTM5LjEwMzUgMTAuNDY3NiAxMzkuMTAzNSAxMS43MDM5IDEzOS4xMDM1IDEyLjk0MDFDMTM2LjUwOTYgMTIuOTQwMSAxMzMuOTE1OCAxMi45NDAxIDEzMS4zMjE5IDEyLjk0MDFDMTMxLjMyMTkgMTkuNDg1NSAxMzEuMzIxOSAyNi4wMzA5IDEzMS4zMjE5IDMyLjU3NjNDMTI5Ljg5ODIgMzIuNTc2MyAxMjguNDc0NSAzMi41NzYzIDEyNy4wNTA3IDMyLjU3NjNDMTI3LjA1MDcgMjYuMDMwOSAxMjcuMDUwNyAxOS40ODU1IDEyNy4wNTA3IDEyLjk0MDFDMTI0LjQzNDggMTIuOTQwMSAxMjEuODE4OCAxMi45NDAxIDExOS4yMDI5IDEyLjk0MDFDMTE5LjIwMjkgMTEuNzAzOSAxMTkuMjAyOSAxMC40Njc2IDExOS4yMDI5IDkuMjMxNEMxMjUuODM2NCA5LjIzMTQgMTMyLjQ2OTkgOS4yMzE0IDEzOS4xMDM1IDkuMjMxNFoiPjwvcGF0aD48cGF0aCBmaWxsPSJibGFjayIgc3Ryb2tlPSJub25lIiBmaWxsLW9wYWNpdHk9IjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLW9wYWNpdHk9IjEiIGlkPSJ0U3ZnMTgzODU1OGRiMjEiIHRpdGxlPSJQYXRoIDciIGQ9Ik0xNTUuNjU0OSAzMi41NzYzQzE1NC44NDkxIDI5Ljg2MSAxNTQuMDQzMyAyNy4xNDU3IDE1My4yMzc1IDI0LjQzMDRDMTUwLjA4MDcgMjQuNDMwNCAxNDYuOTIzOSAyNC40MzA0IDE0My43NjcxIDI0LjQzMDRDMTQyLjk2MTMgMjcuMTQ1NyAxNDIuMTU1NiAyOS44NjEgMTQxLjM0OTggMzIuNTc2M0MxMzkuOTE0OCAzMi41NzYzIDEzOC40Nzk3IDMyLjU3NjMgMTM3LjA0NDcgMzIuNTc2M0MxMzkuMzk1NyAyNC43OTQ3IDE0MS43NDY4IDE3LjAxMyAxNDQuMDk3OCA5LjIzMTRDMTQ3LjAyMjkgOS4yMzE0IDE0OS45NDc5IDkuMjMxNCAxNTIuODcyOSA5LjIzMTRDMTU1LjIzNSAxNy4wMTMgMTU3LjU5NzEgMjQuNzk0NyAxNTkuOTU5MiAzMi41NzYzQzE1OC41MjQ0IDMyLjU3NjMgMTU3LjA4OTYgMzIuNTc2MyAxNTUuNjU0OSAzMi41NzYzWk0xNDQuODU5NCAyMC43MjE3QzE0Ny4yNzY3IDIwLjcyMTcgMTQ5LjY5NCAyMC43MjE3IDE1Mi4xMTE0IDIwLjcyMTdDMTUxLjA4NDkgMTcuMjU1OSAxNTAuMDU4NCAxMy43OSAxNDkuMDMxOSAxMC4zMjQyQzE0OC42Njc1IDEwLjMyNDIgMTQ4LjMwMzIgMTAuMzI0MiAxNDcuOTM4OSAxMC4zMjQyQzE0Ni45MTI0IDEzLjc5IDE0NS44ODU5IDE3LjI1NTkgMTQ0Ljg1OTQgMjAuNzIxN1oiPjwvcGF0aD48L3N2Zz4g" alt="Аффетта" width="160" height="42">
       </a>
-      <nav class="header-nav" aria-label="По предложению">
-        <a href="#scope">Состав работ</a>
-        <a href="#workflow">Порядок работы</a>
-        <a href="#terms">Условия оплаты</a>
-        <a href="#contact">Контакты</a>
-      </nav>
       <button class="print-button" type="button" onclick="window.print()">Сохранить в PDF</button>
     </div>
   </header>
@@ -313,8 +312,8 @@
     <!-- Клиент, объект поддержки и ежемесячная стоимость -->
     <section class="hero" aria-labelledby="proposal-title">
       <div>
-        <p class="recipient">Для [компания клиента]</p>
         <h1 id="proposal-title"><span>Коммерческое</span> <span>предложение</span></h1>
+        <p class="recipient">Для [компания клиента]</p>
         <h2 class="project">Ежемесячная техподдержка</h2>
         <p class="lead">[Укажите, какой сайт или сервис будем сопровождать и что получит клиент.]</p>
       </div>
